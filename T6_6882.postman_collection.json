@@ -1,0 +1,316 @@
+{
+	"info": {
+		"_postman_id": "7fee44d9-bc65-485c-bf73-6ab52ae88457",
+		"name": "T6_6882",
+		"schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json",
+		"_exporter_id": "25565822"
+	},
+	"item": [
+		{
+			"name": "No 1",
+			"item": [
+				{
+					"name": "status 201",
+					"request": {
+						"method": "POST",
+						"header": [],
+						"body": {
+							"mode": "urlencoded",
+							"urlencoded": [
+								{
+									"key": "username",
+									"value": "gun",
+									"type": "text"
+								},
+								{
+									"key": "email",
+									"value": "gun@gmail.com",
+									"type": "text"
+								},
+								{
+									"key": "role",
+									"value": "K",
+									"type": "text"
+								},
+								{
+									"key": "nama",
+									"value": "pak GUNAWAN",
+									"type": "text"
+								},
+								{
+									"key": "password",
+									"value": "gun",
+									"type": "text"
+								},
+								{
+									"key": "confirmation_password",
+									"value": "gun",
+									"type": "text"
+								}
+							]
+						},
+						"url": {
+							"raw": "http://localhost:3000/api/users/register",
+							"protocol": "http",
+							"host": [
+								"localhost"
+							],
+							"port": "3000",
+							"path": [
+								"api",
+								"users",
+								"register"
+							]
+						}
+					},
+					"response": []
+				}
+			]
+		},
+		{
+			"name": "No 2",
+			"item": [
+				{
+					"name": "200",
+					"request": {
+						"method": "POST",
+						"header": [],
+						"body": {
+							"mode": "urlencoded",
+							"urlencoded": [
+								{
+									"key": "username",
+									"value": "noobmaster",
+									"type": "text"
+								},
+								{
+									"key": "password",
+									"value": "ayamlemper",
+									"type": "text"
+								}
+							]
+						},
+						"url": {
+							"raw": "http://localhost:3000/api/users/login",
+							"protocol": "http",
+							"host": [
+								"localhost"
+							],
+							"port": "3000",
+							"path": [
+								"api",
+								"users",
+								"login"
+							]
+						}
+					},
+					"response": []
+				}
+			]
+		},
+		{
+			"name": "No 3",
+			"item": [
+				{
+					"name": "status 200",
+					"request": {
+						"method": "POST",
+						"header": [
+							{
+								"key": "x-auth-token",
+								"value": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VybmFtZSI6Im5vb2JtYXN0ZXIiLCJyb2xlIjoxLCJpYXQiOjE2ODE2NDM2NjMsImV4cCI6MTY4MTY0NDI2M30.u5roW5QYXAKdZZly4IVcqlhyCES6jafEZ0k6OGEl2ZY",
+								"type": "text"
+							}
+						],
+						"body": {
+							"mode": "urlencoded",
+							"urlencoded": [
+								{
+									"key": "nama",
+									"value": "ulatbulu",
+									"type": "text"
+								},
+								{
+									"key": "stok",
+									"value": "10",
+									"type": "text"
+								},
+								{
+									"key": "harga",
+									"value": "Rp 10.000",
+									"type": "text"
+								}
+							]
+						},
+						"url": {
+							"raw": "localhost:3000/api/products",
+							"host": [
+								"localhost"
+							],
+							"port": "3000",
+							"path": [
+								"api",
+								"products"
+							]
+						}
+					},
+					"response": []
+				}
+			]
+		},
+		{
+			"name": "No 4",
+			"item": [
+				{
+					"name": "status 200",
+					"request": {
+						"method": "POST",
+						"header": [
+							{
+								"key": "x-auth-token",
+								"value": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VybmFtZSI6ImVjaG8iLCJyb2xlIjozLCJpYXQiOjE2ODE2NDM3NDcsImV4cCI6MTY4MTY0NDM0N30.e_7O6oZ0mY2y6_kBw3Nw_800mX_fUqOXJU__gGjXc8Y",
+								"type": "text"
+							}
+						],
+						"body": {
+							"mode": "urlencoded",
+							"urlencoded": [
+								{
+									"key": "barcode",
+									"value": "LShJlUy",
+									"type": "text"
+								},
+								{
+									"key": "jumlah_beli",
+									"value": "1",
+									"type": "text"
+								}
+							]
+						},
+						"url": {
+							"raw": "localhost:3000/api/customers/add-items",
+							"host": [
+								"localhost"
+							],
+							"port": "3000",
+							"path": [
+								"api",
+								"customers",
+								"add-items"
+							]
+						}
+					},
+					"response": []
+				}
+			]
+		},
+		{
+			"name": "No 5",
+			"item": [
+				{
+					"name": "status 200",
+					"request": {
+						"method": "POST",
+						"header": [
+							{
+								"key": "x-auth-token",
+								"value": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VybmFtZSI6Imd1biIsInJvbGUiOjIsImlhdCI6MTY4MTY0MzgxMywiZXhwIjoxNjgxNjQ0NDEzfQ.R3cKHzZk0ETbTarJg_F3xqdvBP9X8QQn134JVfAvj2s",
+								"type": "text"
+							}
+						],
+						"body": {
+							"mode": "urlencoded",
+							"urlencoded": [
+								{
+									"key": "username",
+									"value": "echo",
+									"type": "text"
+								}
+							]
+						},
+						"url": {
+							"raw": "localhost:3000/api/checkout",
+							"host": [
+								"localhost"
+							],
+							"port": "3000",
+							"path": [
+								"api",
+								"checkout"
+							]
+						}
+					},
+					"response": []
+				}
+			]
+		},
+		{
+			"name": "No 6",
+			"item": [
+				{
+					"name": "status 200",
+					"request": {
+						"method": "GET",
+						"header": [
+							{
+								"key": "x-auth-token",
+								"value": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VybmFtZSI6Im5vb2JtYXN0ZXIiLCJyb2xlIjoxLCJpYXQiOjE2ODE2NDU5NjgsImV4cCI6MTY4MTY0NjU2OH0.e59vIZWtyVUB-SLGS6z_AKCHAObmpalpoIrvImeR_zc",
+								"type": "text"
+							}
+						],
+						"url": {
+							"raw": "localhost:3000/api/logs",
+							"host": [
+								"localhost"
+							],
+							"port": "3000",
+							"path": [
+								"api",
+								"logs"
+							],
+							"query": [
+								{
+									"key": "",
+									"value": "",
+									"disabled": true
+								}
+							]
+						}
+					},
+					"response": []
+				}
+			]
+		},
+		{
+			"name": "No 7",
+			"item": [
+				{
+					"name": "status 200",
+					"request": {
+						"method": "GET",
+						"header": [
+							{
+								"key": "x-auth-token",
+								"value": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VybmFtZSI6Imd1biIsInJvbGUiOjIsImlhdCI6MTY4MTY0NTc0MCwiZXhwIjoxNjgxNjQ2MzQwfQ.BNuazIqibjEBNAOd3ZA-_U_Iqq6fjJ9kfX7cMEHTvlU",
+								"type": "text"
+							}
+						],
+						"url": {
+							"raw": "localhost:3000/api/customers/history",
+							"host": [
+								"localhost"
+							],
+							"port": "3000",
+							"path": [
+								"api",
+								"customers",
+								"history"
+							]
+						}
+					},
+					"response": []
+				}
+			]
+		}
+	]
+}
